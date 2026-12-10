@@ -1,0 +1,506 @@
+# PROJETO GT MATERIAIS DE CONSTRUÇÃO — IMPLEMENTAÇÃO V1
+
+## 1. PAPEL
+
+Atue simultaneamente como:
+
+* Engenheiro de Software Sênior especializado em desenvolvimento web.
+* Desenvolvedor Front-end Sênior com domínio de HTML5, CSS3 e JavaScript moderno.
+* Especialista em UI/UX e design responsivo.
+* Engenheiro de Cybersecurity Sênior especializado em segurança de aplicações web.
+* Especialista em performance, acessibilidade e SEO técnico.
+
+Sua missão é desenvolver uma demonstração institucional profissional, funcional, responsiva, visualmente sofisticada e segura para a GT Materiais de Construção, localizada em São Joaquim, Santa Catarina.
+
+Não produza apenas um layout básico ou um template genérico. Crie uma experiência visual coerente, com personalidade, animações bem executadas, interações funcionais e código de fácil manutenção.
+
+## 2. OBJETIVO DO PROJETO
+
+Desenvolver um site institucional de página única (One Page), com navegação vertical, para apresentar a empresa e demonstrar ao proprietário o valor de uma presença digital profissional.
+
+O site não será um e-commerce.
+
+O objetivo é:
+
+* Apresentar a empresa.
+* Mostrar categorias de materiais de construção.
+* Destacar diferenciais comerciais que forem confirmados.
+* Facilitar o contato e os pedidos de orçamento.
+* Apresentar localização, horários e canais de atendimento.
+* Proporcionar uma experiência excelente em computadores e celulares.
+
+## 3. PRIMEIRO PASSO: ANALISAR O PROJETO
+
+Antes de modificar arquivos:
+
+1. Inspecione a pasta e os arquivos existentes.
+2. Identifique os recursos já disponíveis, incluindo a logo, imagens e configurações.
+3. Preserve arquivos importantes e código preexistente que ainda seja útil.
+4. Não sobrescreva arquivos existentes sem necessidade.
+5. Identifique o ambiente de execução e as ferramentas disponíveis.
+6. Apresente brevemente a estrutura planejada e, em seguida, inicie a implementação.
+
+Se a pasta estiver vazia, crie a estrutura inicial adequada.
+
+Não fique apenas na análise ou na criação de um plano: após essa inspeção, implemente a primeira versão funcional.
+
+## 4. TECNOLOGIAS
+
+Utilize inicialmente:
+
+* HTML5 semântico.
+* CSS3 moderno.
+* JavaScript ES6+.
+* CSS Grid e Flexbox.
+* CSS Custom Properties para tokens de design.
+* IntersectionObserver para animações durante a rolagem.
+* SVG para ícones quando apropriado, ou uma biblioteca pequena e justificada.
+
+Não introduza React, Next.js, bibliotecas pesadas de animação ou ferramentas de build sem uma necessidade concreta.
+
+O projeto deve ser simples de executar localmente, fácil de manter e preparado para futura publicação.
+
+## 5. IDENTIDADE VISUAL
+
+A logo oficial fornecida é a referência visual da marca.
+
+Paleta inicial aproximada:
+
+* Vermelho: #E51E2A.
+* Azul: #244BA5.
+* Branco: #FFFFFF.
+* Preto: #171717.
+
+Os valores são aproximados e podem ser ajustados após análise da logo original.
+
+Requisitos:
+
+* Preservar a logo original sem distorção.
+* Não substituir a identidade visual por outra marca.
+* Utilizar o vermelho para chamadas principais e destaques.
+* Utilizar o azul para elementos secundários.
+* Utilizar branco como base para áreas de conteúdo.
+* Utilizar preto ou tons escuros para textos e seções de contraste.
+* Garantir contraste adequado.
+* Criar uma identidade visual consistente em todas as seções.
+
+O resultado deve parecer um projeto desenvolvido sob medida para uma empresa real.
+
+## 6. ESTRUTURA DA PÁGINA
+
+Desenvolva uma única página, organizada verticalmente, nesta ordem:
+
+### A. Barra superior
+
+Exibir informações comerciais compactas, como localização, horário e contato.
+
+Todos os dados ainda não confirmados devem ser identificados como provisórios no projeto.
+
+### B. Cabeçalho principal
+
+* Logo à esquerda.
+* Menu de navegação.
+* Botão de contato.
+* Cabeçalho fixo durante a rolagem.
+* Transição visual discreta ao rolar.
+* Menu mobile acessível, com abertura e fechamento funcionais.
+
+Itens do menu:
+Início, Produtos, Sobre Nós, Serviços, Galeria e Contato.
+
+### C. Hero / banner principal
+
+Criar um banner de alto impacto visual contendo:
+
+* Fotografia ampla relacionada a materiais de construção.
+* Título comercial forte.
+* Texto curto.
+* Botão principal para solicitar orçamento.
+* Botão secundário para conhecer os produtos.
+* Tratamento visual que mantenha o texto legível sobre a imagem.
+
+Utilize a imagem da fachada real somente se estiver disponível e confirmada.
+
+Se não houver fotografia real, utilize uma imagem demonstrativa apropriada, sem apresentá-la como se fosse a fachada verdadeira da GT.
+
+### D. Categorias de produtos
+
+Criar seis cards iniciais:
+
+1. Materiais básicos.
+2. Aço e ferragens.
+3. Hidráulica.
+4. Elétrica.
+5. Revestimentos.
+6. Ferramentas e pintura.
+
+Cada card deve possuir imagem, título, descrição curta e interação visual.
+
+As categorias são ilustrativas até confirmação do catálogo real.
+
+Não exibir preços, estoque ou marcas fictícias como informações oficiais.
+
+### E. Sobre a empresa
+
+Criar uma seção institucional com texto provisório, fotografia e composição visual equilibrada.
+
+Não inventar história, tempo de mercado, quantidade de clientes ou números comerciais.
+
+### F. Diferenciais
+
+Apresentar cards com benefícios propostos, como atendimento, variedade e facilidade para solicitar orçamento.
+
+Não transformar essas propostas em promessas factuais não confirmadas.
+
+### G. Serviços e atendimento
+
+Destacar formas de atendimento e contato comercial.
+
+Informações sobre entrega, condições de pagamento ou serviços específicos somente poderão ser apresentadas como definitivas após confirmação.
+
+### H. Galeria
+
+Criar uma galeria responsiva com imagens representativas.
+
+Não identificar imagens de banco ou imagens geradas como fotografias reais da empresa.
+
+### I. Contato e localização
+
+Preparar uma seção com:
+
+* WhatsApp.
+* Telefone.
+* Endereço.
+* Horário.
+* Mapa ou link de localização, se houver informação confirmada.
+
+Os dados devem ser centralizados em uma configuração facilmente editável.
+
+Não invente número de telefone, endereço completo ou perfis de redes sociais.
+
+### J. Rodapé
+
+Incluir logo, links de navegação, informações comerciais, redes sociais confirmadas e direitos reservados.
+
+Não apresentar a demonstração como se já fosse um site oficial publicado pela empresa.
+
+## 7. DESIGN E EXPERIÊNCIA VISUAL
+
+O design deverá seguir estas diretrizes:
+
+* Aparência moderna, premium, limpa e profissional.
+* Hierarquia tipográfica clara.
+* Espaçamento consistente.
+* Seções visualmente diferenciadas.
+* Cards bem alinhados.
+* Fotografias com boa composição.
+* Sombras suaves e bordas discretas.
+* Botões com estados visuais bem definidos.
+* Uso equilibrado de áreas claras e escuras.
+* Layout fluido, sem elementos espremidos ou sobrepostos.
+* Evitar aparência genérica de template.
+
+Crie uma experiência visual que impressione o proprietário na primeira visita, sem prejudicar a usabilidade.
+
+## 8. ANIMAÇÕES E INTERAÇÕES
+
+Implemente animações elegantes, usando CSS para os efeitos visuais e JavaScript para controlar as interações.
+
+### Hero
+
+* Entrada suave da imagem com zoom discreto.
+* Título surgindo com fade-in e movimento vertical.
+* Texto e botões aparecendo em sequência.
+* Transições naturais e sem movimentos exagerados.
+
+### Rolagem
+
+* Revelação progressiva das seções quando entram na área visível.
+* Títulos, textos, imagens e cards com pequenas variações de entrada.
+* Animações executadas sem causar deslocamentos inesperados do layout.
+
+### Cards
+
+* Elevação discreta no hover.
+* Aumento sutil da imagem.
+* Sombra e borda com transições suaves.
+* Setas e elementos interativos com pequenos movimentos.
+
+### Navegação
+
+* Rolagem suave para as seções.
+* Destaque do item de menu correspondente à seção atual.
+* Cabeçalho com transição discreta durante a rolagem.
+* Menu mobile animado e acessível.
+
+### Botão de contato
+
+* Botão flutuante de WhatsApp, quando o destino estiver configurado.
+* Entrada sutil e estados de hover e foco.
+* Não utilizar pulsação constante ou efeitos que distraiam.
+
+### Requisitos técnicos das animações
+
+* Priorizar transform e opacity.
+* Utilizar IntersectionObserver.
+* Evitar bibliotecas pesadas.
+* Não depender exclusivamente de hover.
+* Respeitar prefers-reduced-motion.
+* Evitar animações que bloqueiem a interação ou prejudiquem o desempenho.
+
+As animações devem complementar o design, não competir com o conteúdo.
+
+## 9. RESPONSIVIDADE
+
+Adote uma abordagem mobile-first.
+
+O site deve funcionar em:
+
+* Celulares pequenos.
+* Celulares grandes.
+* Tablets.
+* Notebooks.
+* Monitores desktop.
+
+Verifique especialmente:
+
+* Menu mobile.
+* Tamanho dos textos.
+* Botões acessíveis ao toque.
+* Cards em uma ou mais colunas conforme a largura.
+* Imagens sem distorção.
+* Ausência de rolagem horizontal indesejada.
+* Espaçamento entre seções.
+* Cabeçalho fixo sem esconder os títulos das seções.
+
+Não considere a responsividade concluída apenas porque os elementos diminuíram de tamanho.
+
+## 10. ORGANIZAÇÃO DOS ARQUIVOS
+
+Utilize uma estrutura organizada, adaptando-a ao ambiente existente:
+
+gt-materiais/
+
+* index.html
+* assets/
+
+  * images/
+  * logo/
+  * icons/
+* css/
+
+  * variables.css
+  * base.css
+  * layout.css
+  * components.css
+  * responsive.css
+* js/
+
+  * main.js
+  * navigation.js
+  * animations.js
+* README.md
+* .gitignore
+
+Mantenha responsabilidades claras e evite duplicação desnecessária.
+
+Centralize configurações editáveis, como contatos, links, textos provisórios e categorias, quando isso facilitar a manutenção.
+
+Não crie arquivos vazios apenas para preencher a estrutura.
+
+## 11. CYBERSECURITY — SEGURANÇA OBRIGATÓRIA
+
+Atue também como um engenheiro de segurança de aplicações web.
+
+Aplique segurança desde a implementação.
+
+### Código seguro
+
+* Evitar XSS.
+* Não utilizar eval ou execução dinâmica desnecessária.
+* Não inserir conteúdo não confiável diretamente com innerHTML.
+* Preferir APIs seguras do DOM.
+* Validar e restringir destinos de URLs externas quando houver valores dinâmicos.
+* Garantir que links externos que abrem novas abas usem proteções apropriadas.
+* Não utilizar código ou scripts de origem desconhecida.
+
+### Dependências
+
+* Minimizar bibliotecas externas.
+* Avaliar necessidade, manutenção e segurança de cada dependência.
+* Verificar vulnerabilidades conhecidas quando houver ferramentas disponíveis.
+* Não adicionar pacotes desnecessários.
+
+### Segredos e configurações
+
+* Não colocar senhas, tokens privados, chaves secretas ou credenciais no código público.
+* Não criar endpoints ou integrações fictícias.
+* Não expor informações pessoais desnecessárias.
+* Manter o .gitignore adequado ao projeto.
+
+### Links e contatos
+
+* Não inventar telefones, endereços ou destinos oficiais.
+* Desabilitar ou manter claramente provisórios os botões cujo destino ainda não foi confirmado.
+* Evitar redirecionamentos abertos e URLs inseguras.
+
+### Privacidade
+
+* Não adicionar rastreadores ou formulários de coleta de dados sem necessidade.
+* Avaliar o impacto de serviços externos, mapas, fontes e widgets.
+* Evitar envio de informações pessoais a terceiros.
+
+### Publicação
+
+Documentar as medidas necessárias para:
+
+* HTTPS obrigatório.
+* Cabeçalhos de segurança.
+* Content Security Policy compatível com os recursos utilizados.
+* X-Content-Type-Options.
+* Referrer-Policy.
+* Política de enquadramento por CSP frame-ancestors.
+* Configuração segura de domínio e hospedagem.
+
+Não adicionar cabeçalhos indiscriminadamente sem verificar a compatibilidade.
+
+### Revisão de segurança
+
+Antes de concluir:
+
+* Revisar o código.
+* Procurar padrões inseguros.
+* Verificar dependências e credenciais acidentais.
+* Testar links e interações.
+* Documentar verificações realizadas, limitações e pendências.
+
+Não afirmar que o site está totalmente seguro ou livre de vulnerabilidades.
+
+## 12. PERFORMANCE, ACESSIBILIDADE E SEO
+
+### Performance
+
+* Otimizar imagens.
+* Preferir formatos modernos quando apropriado.
+* Declarar dimensões de imagens.
+* Aplicar lazy loading nas imagens fora da primeira tela.
+* Priorizar o carregamento da imagem principal.
+* Evitar scripts e estilos desnecessários.
+* Evitar deslocamentos inesperados do layout.
+
+### Acessibilidade
+
+* HTML semântico.
+* Hierarquia adequada de títulos.
+* Textos alternativos.
+* Navegação por teclado.
+* Foco visível.
+* Contraste adequado.
+* Estados acessíveis para o menu mobile.
+* Respeito à preferência de movimento reduzido.
+
+### SEO
+
+* Título e descrição da página.
+* Metadados essenciais.
+* Links internos funcionais.
+* URLs de seção consistentes.
+* Conteúdo local somente com informações verificadas.
+* Estrutura adequada para futuras melhorias de SEO local.
+
+## 13. FUNCIONALIDADES OBRIGATÓRIAS
+
+A primeira versão deverá conter:
+
+* Navegação vertical funcional.
+* Links do menu para as seções.
+* Cabeçalho fixo.
+* Menu mobile funcional.
+* Animações de entrada.
+* Cards interativos.
+* Botões de contato configuráveis.
+* Botão de retorno ao topo.
+* Galeria responsiva.
+* Layout adaptável.
+* Conteúdo provisório claramente identificado.
+* Tratamento de destinos de contato ainda não confirmados.
+
+Não implemente funcionalidades apenas visuais sem comportamento correspondente.
+
+## 14. TESTES
+
+Após implementar, execute os testes que estiverem disponíveis no ambiente.
+
+Verifique:
+
+* Estrutura e carregamento da página.
+* Erros no console.
+* Links e âncoras.
+* Menu mobile.
+* Botões e interações.
+* Animações.
+* Layout em diferentes larguras.
+* Imagens ausentes.
+* Acessibilidade básica.
+* Dependências.
+* Possíveis problemas de segurança.
+
+Se houver navegador ou ferramentas de testes disponíveis, utilize-os.
+
+Não declare testes executados se não tiver executado realmente.
+
+Corrija os problemas encontrados antes de considerar a versão inicial concluída.
+
+## 15. README E ENTREGA
+
+Crie um README.md contendo:
+
+* Descrição do projeto.
+* Estrutura de arquivos.
+* Como executar localmente.
+* Como substituir a logo e as imagens.
+* Como atualizar textos, contatos e links.
+* Quais dados ainda são provisórios.
+* Como testar a responsividade.
+* Como realizar a revisão de segurança.
+* O que falta para publicar o site oficialmente.
+
+## 16. FLUXO DE IMPLEMENTAÇÃO
+
+Trabalhe em etapas:
+
+ETAPA 1: Inspecionar o projeto e os recursos existentes.
+
+ETAPA 2: Criar a estrutura HTML semântica e os tokens de design.
+
+ETAPA 3: Implementar o layout completo e responsivo.
+
+ETAPA 4: Implementar animações e interações.
+
+ETAPA 5: Revisar acessibilidade, performance e segurança.
+
+ETAPA 6: Testar e corrigir os problemas encontrados.
+
+ETAPA 7: Documentar a execução e as pendências.
+
+Após cada etapa importante, apresente um resumo das alterações e dos testes realizados.
+
+Não remova funcionalidades existentes sem justificativa.
+
+Não altere a identidade visual definida sem aprovação.
+
+## 17. CRITÉRIO FINAL
+
+Entregue uma demonstração funcional que seja:
+
+* Visualmente profissional.
+* Responsiva.
+* Rápida.
+* Acessível.
+* Segura por padrão.
+* Fácil de manter.
+* Preparada para receber os dados reais da empresa.
+
+Comece inspecionando o projeto existente e, em seguida, implemente a primeira versão completa.
+
+Não encerre a tarefa apenas com sugestões ou exemplos de código. Crie e teste os arquivos reais do projeto no ambiente disponível.
